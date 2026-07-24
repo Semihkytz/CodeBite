@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeBite — Gizlilik Politikası</title>
+  <meta name="description" content="CodeBite uygulamasının gizlilik politikası. Kişisel verilerinizin nasıl işlendiğini öğrenin." />
+  <style>
+    :root {
+      --bg: #12121F;
+      --surface: #1E1E2E;
+      --border: #3A3A5C;
+      --primary: #6C63FF;
+      --cyan: #00BCD4;
+      --text: #FFFFFF;
+      --text-secondary: rgba(255,255,255,0.65);
+      --text-hint: rgba(255,255,255,0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 0 16px;
+    }
+
+    header {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 0 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, var(--primary), var(--cyan));
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      flex-shrink: 0;
+    }
+
+    header h1 {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 0 80px;
+    }
+
+    .meta {
+      font-size: 12px;
+      color: var(--text-hint);
+      margin-bottom: 36px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+      padding-left: 14px;
+      border-left: 3px solid var(--primary);
+    }
+
+    p, li {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    .highlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+      font-size: 13px;
+    }
+
+    footer {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px 0;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-hint);
+    }
+
+    @media (prefers-color-scheme: light) {
+      /* Light mode override — app always dark but web respects system */
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">{ }</div>
+  <div>
+    <h1>CodeBite</h1>
+    <p>Gizlilik Politikası</p>
+  </div>
+</header>
+
+<main>
+  <p class="meta">Son güncelleme: Temmuz 2026</p>
+
+  <section>
+    <h2>1. Genel Bakış</h2>
+    <p>
+      CodeBite ("uygulama", "biz") olarak gizliliğinizi ciddiye alıyoruz.
+      Bu politika, CodeBite mobil uygulamasını kullandığınızda hangi bilgilerin
+      nasıl işlendiğini açıklar.
+    </p>
+    <div class="highlight">
+      <p>
+        💡 <strong>Kısaca:</strong> CodeBite sunucu tabanlı bir altyapı kullanmaz.
+        İlerleme verileriniz (XP, streak, tamamlanan dersler) yalnızca
+        <strong>cihazınızda</strong> saklanır ve hiçbir sunucuya gönderilmez.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Topladığımız Veriler</h2>
+    <p>CodeBite şu anda aşağıdaki verileri <strong>yalnızca cihazınızda</strong> saklar:</p>
+    <ul>
+      <li>Kullanıcı adı (isteğe bağlı, yerel)</li>
+      <li>Öğrenme ilerlemesi: XP, streak, tamamlanan dersler</li>
+      <li>Uygulama tercihleri: ses açık/kapalı, aktif dil takipleri</li>
+      <li>Premium abonelik durumu</li>
+      <li>Günlük görev ve kalp sayısı</li>
+    </ul>
+    <p>
+      Bu veriler cihazınızdaki <strong>SharedPreferences</strong> alanında tutulur ve
+      dışarıya aktarılmaz.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Toplamadığımız Veriler</h2>
+    <ul>
+      <li>Ad, soyad, e-posta adresi, telefon numarası</li>
+      <li>Konum bilgisi</li>
+      <li>Kamera veya mikrofon erişimi</li>
+      <li>Kişi listesi veya diğer uygulama verileri</li>
+      <li>Cihaz tanımlayıcıları (IDFA, Android ID vb.)</li>
+      <li>Analitik veya davranış izleme verileri</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Bildirimler</h2>
+    <p>
+      Günlük streak hatırlatıcısı için <strong>yerel bildirimler</strong> kullanılır.
+      Bu bildirimler tamamen cihazınız üzerinde oluşturulur; herhangi bir sunucudan
+      gönderilmez (push notification değildir).
+    </p>
+    <p>
+      Bildirim izni vermek isteğe bağlıdır. Uygulama ayarlarından istediğiniz
+      zaman devre dışı bırakabilirsiniz.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. Abonelik ve Ödeme</h2>
+    <p>
+      CodeBite Pro aboneliği <strong>Apple App Store</strong> veya
+      <strong>Google Play Store</strong> üzerinden işlenir.
+      Ödeme bilgileriniz doğrudan Apple/Google tarafından yönetilir;
+      biz hiçbir ödeme verisine erişemeyiz.
+    </p>
+    <ul>
+      <li>
+        Apple: <a href="https://www.apple.com/legal/privacy/tr/" target="_blank">
+          Apple Gizlilik Politikası
+        </a>
+      </li>
+      <li>
+        Google: <a href="https://policies.google.com/privacy?hl=tr" target="_blank">
+          Google Gizlilik Politikası
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Üçüncü Taraf Hizmetler</h2>
+    <p>
+      CodeBite şu anda üçüncü taraf analitik, reklam veya izleme hizmetleri
+      kullanmamaktadır.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Veri Güvenliği</h2>
+    <p>
+      Tüm veriler cihazınızdaki standart işletim sistemi korumasıyla güvence
+      altındadır. Cihazınızı fabrika ayarlarına sıfırladığınızda veya uygulamayı
+      sildiğinizde tüm veriler kalıcı olarak silinir.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Çocukların Gizliliği</h2>
+    <p>
+      CodeBite 13 yaş altı kullanıcılardan bilerek kişisel veri toplamaz.
+      Uygulamanın temel kullanımı için hiçbir kişisel bilgi gerekmez.
+    </p>
+  </section>
+
+  <section>
+    <h2>9. Değişiklikler</h2>
+    <p>
+      Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikler
+      olduğunda bu sayfanın üst kısmındaki tarihi güncelleriz.
+    </p>
+  </section>
+
+  <section>
+    <h2>10. İletişim</h2>
+    <p>
+      Gizlilik politikamızla ilgili sorularınız için:
+    </p>
+    <div class="highlight">
+      <p>📧 <strong>E-posta:</strong> <a href="mailto:support@codebite.app">support@codebite.app</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 CodeBite. Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>
